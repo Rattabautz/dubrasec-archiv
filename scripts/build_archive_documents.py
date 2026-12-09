@@ -113,7 +113,7 @@ def build(md):
     def page(c,d):
         c.saveState();w,h=A4;c.setStrokeColor(HexColor(TEAL));c.line(19*mm,h-18*mm,w-19*mm,h-18*mm)
         c.setFont('DS',7);c.setFillColor(HexColor(MUTED))
-        c.drawString(19*mm,15*mm,'DubraSec · Security Intelligence · '+('KW 43/2026' if weekly else date))
+        c.drawString(19*mm,15*mm,'DubraSec · Security Intelligence · '+(week_display if weekly else date))
         c.drawRightString(w-19*mm,15*mm,'Seite '+str(d.page));c.restoreState()
     SimpleDocTemplate(str(pdf),pagesize=A4,leftMargin=19*mm,rightMargin=19*mm,topMargin=23*mm,bottomMargin=22*mm,title='DubraSec '+('Wochenbericht '+week_display if weekly else 'Tagesbericht '+date)).build(flow,onFirstPage=page,onLaterPages=page)
     print('generated',docx,pdf)
