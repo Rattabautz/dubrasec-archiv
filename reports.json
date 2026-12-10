@@ -3640,5 +3640,24 @@
       "OT"
     ],
     "summary": "Europaweite Kühlanlagen-Cybervorfälle, Ivanti-VPN-Exploitkette, ukrainische Energie-KRITIS und DLR-Konferenz sowie Frankreich-Streik im 7-Tage-Ausblick."
+  },
+  {
+    "id": "daily-security-intelligence-2026-12-10",
+    "type": "day",
+    "date": "2026-12-10",
+    "start": "2026-12-09",
+    "end": "2026-12-10",
+    "title": "DubraSec Security Intelligence Tagesbericht",
+    "subtitle": "09.–10.12.2026 | 24-Stunden-Lagebild und 7-Tage-Ausblick · eingeschränkte Abdeckung",
+    "file": "Tagesberichte/2026-12-10_Security_Intelligence.md",
+    "docx": "Tagesberichte/DubraSec_Tagesbericht_2026-12-10.docx",
+    "pdf": "Tagesberichte/DubraSec_Tagesbericht_2026-12-10.pdf",
+    "tags": [
+      "KRITIS",
+      "Cyber",
+      "Versicherungen",
+      "7-Tage-Ausblick"
+    ],
+    "summary": "Wiederanlauf bei Munich Re, Microsoft-Sicherheitswarnung, Ermittlungen im Bahnverkehr und Kölner Veranstaltungsausblick. Einzelne Unternehmen, das AXA-Vorstandsmonitoring und Teile des 7-Tage-Ausblicks wurden nicht vollständig geprüft."
   }
 ]
