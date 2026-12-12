@@ -3678,5 +3678,24 @@
       "7-Tage-Ausblick"
     ],
     "summary": "Warnung zu F5 BIG-IP APM, Wiederherstellung bei Munich Re und Kölner Veranstaltungsausblick. Einzelne Unternehmen, das AXA-Vorstandsmonitoring und Teile des 7-Tage-Ausblicks wurden nicht vollständig geprüft."
+  },
+  {
+    "id": "daily-security-intelligence-2026-12-12",
+    "type": "day",
+    "date": "2026-12-12",
+    "start": "2026-12-11",
+    "end": "2026-12-12",
+    "title": "DubraSec Security Intelligence Tagesbericht",
+    "subtitle": "11.–12.12.2026 | 24-Stunden-Lagebild und 7-Tage-Ausblick · eingeschränkte Abdeckung",
+    "file": "Tagesberichte/2026-12-12_Security_Intelligence.md",
+    "docx": "Tagesberichte/DubraSec_Tagesbericht_2026-12-12.docx",
+    "pdf": "Tagesberichte/DubraSec_Tagesbericht_2026-12-12.pdf",
+    "tags": [
+      "KRITIS",
+      "Cyber",
+      "Versicherungen",
+      "7-Tage-Ausblick"
+    ],
+    "summary": "PAN-OS-Sicherheitswarnung und regionaler Verkehrsausblick. Einzelne Unternehmen, das AXA-Vorstandsmonitoring und Teile des 7-Tage-Ausblicks wurden nicht vollständig geprüft."
   }
 ]
