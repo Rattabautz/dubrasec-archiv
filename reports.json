@@ -3697,5 +3697,24 @@
       "7-Tage-Ausblick"
     ],
     "summary": "PAN-OS-Sicherheitswarnung und regionaler Verkehrsausblick. Einzelne Unternehmen, das AXA-Vorstandsmonitoring und Teile des 7-Tage-Ausblicks wurden nicht vollständig geprüft."
+  },
+  {
+    "id": "daily-security-intelligence-2026-12-14",
+    "type": "day",
+    "date": "2026-12-14",
+    "start": "2026-12-13",
+    "end": "2026-12-14",
+    "title": "DubraSec Security Intelligence Tagesbericht",
+    "subtitle": "13.–14.12.2026 | 24-Stunden-Lagebild und 7-Tage-Ausblick · eingeschränkte Abdeckung",
+    "file": "Tagesberichte/2026-12-14_Security_Intelligence.md",
+    "docx": "Tagesberichte/DubraSec_Tagesbericht_2026-12-14.docx",
+    "pdf": "Tagesberichte/DubraSec_Tagesbericht_2026-12-14.pdf",
+    "tags": [
+      "KRITIS",
+      "Cyber",
+      "Versicherungen",
+      "7-Tage-Ausblick"
+    ],
+    "summary": "Verspätungen nach einem Vorfall an der Bahnstrecke in Niedersachsen, Rückblick auf Kölner Versammlungen und PAN-OS-Updateausblick. Einzelne Unternehmen, das AXA-Vorstandsmonitoring und Teile des 7-Tage-Ausblicks wurden nicht vollständig geprüft."
   }
 ]
