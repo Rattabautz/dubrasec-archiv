@@ -3773,5 +3773,24 @@
       "7-Tage-Ausblick"
     ],
     "summary": "Behördenwarnungen zu VMware und Oracle, verstärkte Bundespolizeipräsenz an NRW-Bahnhöfen, Wiederanlauf bei Munich Re und Kölner Verkehrsausblick. Betreiber, Vorstandsmonitoring und Ausblick nicht vollständig geprüft."
+  },
+  {
+    "id": "daily-security-intelligence-2026-12-18",
+    "type": "day",
+    "date": "2026-12-18",
+    "start": "2026-12-17",
+    "end": "2026-12-18",
+    "title": "DubraSec Security Intelligence Tagesbericht",
+    "subtitle": "17.–18.12.2026 | 24-Stunden-Lagebild und 7-Tage-Ausblick · eingeschränkte Abdeckung",
+    "file": "Tagesberichte/2026-12-18_Security_Intelligence.md",
+    "docx": "Tagesberichte/DubraSec_Tagesbericht_2026-12-18.docx",
+    "pdf": "Tagesberichte/DubraSec_Tagesbericht_2026-12-18.pdf",
+    "tags": [
+      "KRITIS",
+      "Cyber",
+      "Versicherungen",
+      "7-Tage-Ausblick"
+    ],
+    "summary": "Behördenwarnungen zu Cisco und Fortinet, Nachverfolgung bei Munich Re und ERGO sowie Kölner Bahnhofs- und Verkehrsausblick. Betreiber, Vorstandsmonitoring und Ausblick nicht vollständig geprüft."
   }
 ]
